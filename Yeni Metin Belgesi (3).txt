@@ -1,0 +1,7 @@
+var m="yaşasın türkmenistan";   
+  function foo(parametre) {                             
+var slg=''; 
+for(i=0;i<parametre.length;i++){
+ slg=slg+parametre[i];   
+ alert(slg);  } } 
+foo(m)
